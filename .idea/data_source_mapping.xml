@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ea858d97-c303-4f32-abfe-1dd4c3c2866e/console.sql" value="ea858d97-c303-4f32-abfe-1dd4c3c2866e" />
+    <file url="file://$PROJECT_DIR$/app/persistence/_migration/V2__create-transaction-table.sql" value="ea858d97-c303-4f32-abfe-1dd4c3c2866e" />
+  </component>
+</project>

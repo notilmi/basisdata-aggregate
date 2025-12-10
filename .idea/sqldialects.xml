@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/app/persistence/_migration/V2__create-transaction-table.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/app/persistence/repository/ProdukRepository.ts" dialect="GenericSQL" />
+    <file url="PROJECT" dialect="MySQL" />
+  </component>
+</project>
